@@ -1,0 +1,12 @@
+{
+  "title": "Shivkrupa Tours and Travels | Travel. Explore. Enjoy.",
+  "language": "en",
+  "description": "Shivkrupa Tours and Travels offers comfortable car rentals, Maharashtra tour packages, and travel enquiries from Punawale, Pimpri-Chinchwad.",
+  "robots": {
+    "index": true
+  },
+  "accessibility": {
+    "addBypassLinks": false,
+    "ignoreReducedMotion": false
+  }
+}
